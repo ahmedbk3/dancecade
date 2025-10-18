@@ -1,0 +1,35 @@
+[remap]
+
+importer="texture"
+type="StreamTexture"
+path="res://.import/1601.m00.i121.n032.S.c12.201754925 Red brick wall vector seamless background.jpg-43ecc52b965684caa48a30e76a7ba37d.stex"
+metadata={
+"vram_texture": false
+}
+
+[deps]
+
+source_file="res://1601.m00.i121.n032.S.c12.201754925 Red brick wall vector seamless background.jpg"
+dest_files=[ "res://.import/1601.m00.i121.n032.S.c12.201754925 Red brick wall vector seamless background.jpg-43ecc52b965684caa48a30e76a7ba37d.stex" ]
+
+[params]
+
+compress/mode=0
+compress/lossy_quality=0.7
+compress/hdr_mode=0
+compress/bptc_ldr=0
+compress/normal_map=0
+flags/repeat=0
+flags/filter=false
+flags/mipmaps=false
+flags/anisotropic=false
+flags/srgb=2
+process/fix_alpha_border=false
+process/premult_alpha=false
+process/HDR_as_SRGB=false
+process/invert_color=false
+process/normal_map_invert_y=false
+stream=false
+size_limit=0
+detect_3d=false
+svg/scale=1.0

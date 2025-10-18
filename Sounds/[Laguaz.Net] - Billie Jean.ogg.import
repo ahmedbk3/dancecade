@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/[Laguaz.Net] - Billie Jean.ogg-d3616dddcd4c5c1e4a54319fcad3a3a1.oggstr"
+
+[deps]
+
+source_file="res://Sounds/[Laguaz.Net] - Billie Jean.ogg"
+dest_files=[ "res://.import/[Laguaz.Net] - Billie Jean.ogg-d3616dddcd4c5c1e4a54319fcad3a3a1.oggstr" ]
+
+[params]
+
+loop=true
+loop_offset=0
